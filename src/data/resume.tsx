@@ -60,12 +60,6 @@ export const DATA = {
         icon: Icons.x,
         navbar: true,
       },
-      Youtube: {
-        name: "Youtube",
-        url: "",
-        icon: Icons.youtube,
-        navbar: false,
-      },
       email: {
         name: "Send Email",
         url: "mailto:feranmioyelowo@gmail.com",
@@ -84,7 +78,7 @@ export const DATA = {
       title: "Frontend Developer",
       logoUrl: "/funkash-logo.png",
       start: "Jan 2025",
-      end: "May 2026",
+      end: "Nov 2026",
       description:
         "Led front-end development of Limpiar, a platform connecting property managers with vetted cleaning agencies. Developed dedicated dashboards and workflows for property managers, cleaning agencies, and administrators. Built responsive and scalable interfaces using modern frontend technologies. Improved platform usability, maintainability, and performance.",
     },
@@ -149,33 +143,20 @@ export const DATA = {
         "Tailwind CSS",
         "Vercel",
       ],
-      links: [],
-      image: "",
-      video: "",
-    },
-    {
-      title: "Monexus",
-      href: "",
-      dates: "Current",
-      active: true,
-      description:
-        "A fintech-focused platform providing secure transactions, identity verification, and seamless digital financial experiences.",
-      technologies: [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Supabase",
-        "Tailwind CSS",
-        "Vercel",
+      links: [
+        {
+          type: "Website",
+          href: "https://yrdly.ng/",
+          icon: <Icons.globe className="size-3" />,
+        },
       ],
-      links: [],
-      image: "",
+      image: "/project images/yrdly.png",
       video: "",
     },
     {
       title: "Street Priests",
       href: "https://streetpriests.org",
-      dates: "Past",
+      dates: "Aug 2025 - Nov 2025",
       active: true,
       description:
         "Street Priests is a youth-led Nigerian non-governmental organization headquartered in Calabar, dedicated to rescuing, sheltering, educating, and empowering homeless street children through education, mentorship, protection, and support programs.",
@@ -194,13 +175,13 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "",
+      image: "/project images/streetpriest.png",
       video: "",
     },
     {
       title: "Farrah Tutors",
       href: "https://www.farrahtutors.com/",
-      dates: "Past",
+      dates: "Feb 2026 - May 2026",
       active: true,
       description:
         "Farrah Tutors is a personalized educational platform offering both virtual and physical tutoring services, academic support, homework assistance, and examination preparation for students at various educational levels.",
@@ -224,8 +205,8 @@ export const DATA = {
     },
     {
       title: "Limpiar",
-      href: "",
-      dates: "Jan 2025 - May 2026",
+      href: "https://getleansite.com/",
+      dates: "Jan 2025 - May 2025",
       active: true,
       description:
         "A platform connecting property managers with professional cleaning agencies through streamlined booking, scheduling, and management workflows.",
@@ -236,8 +217,14 @@ export const DATA = {
         "API Integrations",
         "Vercel",
       ],
-      links: [],
-      image: "",
+      links: [
+        {
+          type: "Website",
+          href: "https://getleansite.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/project images/limpiar.png",
       video: "",
     },
   ],
