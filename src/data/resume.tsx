@@ -128,7 +128,7 @@ export const DATA = {
   projects: [
     {
       title: "Yrdly",
-      href: "",
+      href: "https://yrdly.ng/",
       dates: "Current",
       active: true,
       description:
