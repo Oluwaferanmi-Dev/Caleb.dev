@@ -76,9 +76,9 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Frontend Developer",
-      logoUrl: "/funkash-logo.png",
+      logoUrl: "/funkashlogo.png",
       start: "Jan 2025",
-      end: "Nov 2026",
+      end: "Nov 2025",
       description:
         "Led front-end development of Limpiar, a platform connecting property managers with vetted cleaning agencies. Developed dedicated dashboards and workflows for property managers, cleaning agencies, and administrators. Built responsive and scalable interfaces using modern frontend technologies. Improved platform usability, maintainability, and performance.",
     },
