@@ -80,7 +80,7 @@ export const DATA = {
       start: "Jan 2025",
       end: "Nov 2025",
       description:
-        "Led front-end development of Limpiar, a platform connecting property managers with vetted cleaning agencies. Developed dedicated dashboards and workflows for property managers, cleaning agencies, and administrators. Built responsive and scalable interfaces using modern frontend technologies. Improved platform usability, maintainability, and performance.",
+        "Led front-end development of LeanSite AI, a platform connecting property managers with vetted cleaning agencies. Developed dedicated dashboards and workflows for property managers, cleaning agencies, and administrators. Built responsive and scalable interfaces using modern frontend technologies. Improved platform usability, maintainability, and performance.",
     },
     {
       company: "KNFRMD WEB CORP.",
@@ -204,7 +204,7 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Limpiar",
+      title: "LeanSite AI",
       href: "https://getleansite.com/",
       dates: "Jan 2025 - May 2025",
       active: true,
