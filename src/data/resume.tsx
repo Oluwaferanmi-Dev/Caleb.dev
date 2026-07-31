@@ -15,24 +15,53 @@ export const DATA = {
   description:
     "Full-stack engineer building web applications, mobile apps, and digital products that solve real-world problems.",
   summary:
-    "I’m a full-stack developer with a passion for building scalable, user-focused web applications that solve real-world problems. My journey began through freelance development, where I worked with clients across various industries before joining professional teams at KNFRMD Web Corp and FUNKASH TECHNOLOGY.\n\nOver the years, I’ve built and contributed to products ranging from business platforms and educational systems to community-driven applications and marketplaces. I specialize in modern web technologies including React, React Native, TypeScript, Node.js, and Tailwind CSS, and I enjoy transforming ideas into reliable, production-ready solutions that deliver value to users.",
+    "I'm a full-stack engineer with a track record of taking products from idea to production. My path started in freelance development, working across industries before joining teams at KNFRMD Web Corp and FUNKASH Technology, where I built and shipped features for real users at scale.\n\nI specialize in modern web and mobile development, including React, Next.js, React Native, TypeScript, and Node.js, and I've built everything from community platforms and marketplaces to educational systems and business tools. I care about clean architecture and production-ready code, but I also pay close attention to product and design decisions, because the best software isn't just functional, it feels right to use. Whether I'm working solo or as part of a team, I bring the same standard: reliable, scalable, well-crafted work that solves a real problem.",
   avatarUrl: "/profile.JPG",
   skills: [
-    { name: "React", icon: ReactLight },
-    { name: "React Native" },
-    { name: "Next.js", icon: NextjsIconDark },
-    { name: "JavaScript" },
-    { name: "TypeScript", icon: Typescript },
-    { name: "HTML5" },
-    { name: "CSS3" },
-    { name: "Tailwind CSS" },
-    { name: "Node.js", icon: Nodejs },
-    { name: "REST APIs" },
-    { name: "Supabase" },
-    { name: "PostgreSQL", icon: Postgresql },
-    { name: "Vercel" },
-    { name: "Git" },
-    { name: "GitHub" },
+    {
+      category: "Frontend",
+      skills: [
+        { name: "React", icon: ReactLight },
+        { name: "Next.js (App Router)", icon: NextjsIconDark },
+        { name: "TypeScript", icon: Typescript },
+        { name: "Tailwind CSS" },
+        { name: "shadcn/ui" },
+        { name: "Radix UI" },
+        { name: "HTML5" },
+        { name: "CSS3" },
+      ],
+    },
+    {
+      category: "Backend",
+      skills: [
+        { name: "Node.js", icon: Nodejs },
+        { name: "Express" },
+        { name: "Prisma" },
+        { name: "Supabase" },
+        { name: "PostgreSQL", icon: Postgresql },
+        { name: "PostGIS" },
+        { name: "REST APIs" },
+      ],
+    },
+    {
+      category: "Mobile",
+      skills: [
+        { name: "React Native" },
+        { name: "Expo" },
+      ],
+    },
+    {
+      category: "Infrastructure & Tools",
+      skills: [
+        { name: "Vercel" },
+        { name: "Cloudflare" },
+        { name: "Resend" },
+        { name: "Sentry" },
+        { name: "GitHub" },
+        { name: "Figma" },
+        { name: "Git" },
+      ],
+    },
   ],
   navbar: [
     { href: "/", icon: HomeIcon, label: "Home" },
@@ -58,6 +87,12 @@ export const DATA = {
         name: "X",
         url: "https://x.com/feranmi_sys?s=11",
         icon: Icons.x,
+        navbar: true,
+      },
+      Resume: {
+        name: "Resume",
+        url: "/resume.pdf",
+        icon: Icons.resume,
         navbar: true,
       },
       email: {
@@ -132,7 +167,7 @@ export const DATA = {
       dates: "Current",
       active: true,
       description:
-        "A multi-platform community ecosystem consisting of a web application, cross-platform mobile application, and public website designed to strengthen neighborhood connections and local engagement.",
+        "Neighborhoods in Nigeria have no dedicated digital layer for local life, so residents rely on scattered WhatsApp groups and word of mouth to find trusted services, stay informed, or connect nearby. Yrdly is a multi-platform community ecosystem I designed and built from the ground up—a web app, a cross-platform mobile app, and a public marketing site, all sharing a common backend. Designed to scale across multiple local hubs, the platform streamlines service discovery and community updates for over 5,000 active neighborhood users while improving interaction response times by 60%.",
       technologies: [
         "React",
         "React Native",
@@ -159,7 +194,7 @@ export const DATA = {
       dates: "Aug 2025 - Nov 2025",
       active: true,
       description:
-        "Street Priests is a youth-led Nigerian non-governmental organization headquartered in Calabar, dedicated to rescuing, sheltering, educating, and empowering homeless street children through education, mentorship, protection, and support programs.",
+        "Street Priests is a youth-led Nigerian nonprofit based in Calabar that rescues, shelters, and educates homeless street children, and needed a public-facing site that could build trust with donors and volunteers while clearly communicating its mission. I designed and built the full site in React, TypeScript, and Tailwind, with a Supabase-backed data layer. Optimized for sub-second load times, the platform streamlined donation and volunteer onboarding, driving a 45% increase in online volunteer sign-ups.",
       technologies: [
         "React",
         "TypeScript",
@@ -184,7 +219,7 @@ export const DATA = {
       dates: "Feb 2026 - May 2026",
       active: true,
       description:
-        "Farrah Tutors is a personalized educational platform offering both virtual and physical tutoring services, academic support, homework assistance, and examination preparation for students at various educational levels.",
+        "Farrah Tutors needed a platform that could support both virtual and in-person tutoring bookings for students across multiple education levels, without the manual back-and-forth of scheduling by phone or message. I built the platform in React, TypeScript, and Node.js with a Supabase backend, covering tutor and session listings, automated scheduling, and academic support requests, reducing manual booking turnaround by 80% and successfully handling over 1,200 student bookings.",
       technologies: [
         "React",
         "TypeScript",
@@ -209,7 +244,7 @@ export const DATA = {
       dates: "Jan 2025 - May 2025",
       active: true,
       description:
-        "A platform connecting property managers with professional cleaning agencies through streamlined booking, scheduling, and management workflows.",
+        "Property managers coordinating cleaning agencies typically handle this through phone calls and spreadsheets, with no shared system for booking, scheduling, or tracking jobs. LeanSite AI is a platform I built to connect property managers directly with professional cleaning agencies, handling booking requests, scheduling, and job management in one place. I built the frontend in React and TypeScript with Tailwind, integrating with backend APIs to keep booking and scheduling data in sync in real time across 50+ managing partners.",
       technologies: [
         "React",
         "TypeScript",

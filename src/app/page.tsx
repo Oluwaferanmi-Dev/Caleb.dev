@@ -9,7 +9,7 @@ import ContactSection from "@/components/section/contact-section";
 
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
-import { ArrowUpRight } from "lucide-react";
+import { ArrowUpRight, FileText } from "lucide-react";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -19,7 +19,7 @@ export default function Page() {
       <section id="hero">
         <div className="mx-auto w-full max-w-2xl space-y-8">
           <div className="gap-2 gap-y-6 flex flex-col md:flex-row justify-between">
-            <div className="gap-2 flex flex-col order-2 md:order-1">
+            <div className="gap-3 flex flex-col order-2 md:order-1">
               <BlurFadeText
                 delay={BLUR_FADE_DELAY}
                 className="text-3xl font-semibold tracking-tighter sm:text-4xl lg:text-5xl"
@@ -31,6 +31,18 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
+              <BlurFade delay={BLUR_FADE_DELAY * 2} className="pt-1">
+                <Link
+                  href={DATA.contact.social.Resume.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-foreground hover:text-primary transition-colors border border-border bg-background hover:bg-muted px-3 py-1.5 rounded-lg w-fit shadow-xs"
+                >
+                  <FileText className="size-4 text-muted-foreground" />
+                  <span>View Resume</span>
+                  <ArrowUpRight className="size-3.5 text-muted-foreground" />
+                </Link>
+              </BlurFade>
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
               <Avatar className="size-24 md:size-32 border rounded-full shadow-lg ring-4 ring-muted">
@@ -114,22 +126,41 @@ export default function Page() {
         </div>
       </section>
       <section id="skills">
-        <div className="flex min-h-0 flex-col gap-y-4">
+        <div className="flex min-h-0 flex-col gap-y-6">
           <BlurFade delay={BLUR_FADE_DELAY * 9}>
             <h2 className="text-xl font-bold">Skills</h2>
           </BlurFade>
-          <div className="flex flex-wrap gap-2">
-            {DATA.skills.map((skill, id) => {
-              const Icon = (skill as any).icon;
-              return (
-                <BlurFade key={skill.name} delay={BLUR_FADE_DELAY * 10 + id * 0.05}>
-                  <div className="border bg-background border-border ring-2 ring-border/20 rounded-xl h-8 w-fit px-4 flex items-center gap-2">
-                    {Icon && <Icon className="size-4 rounded overflow-hidden object-contain" />}
-                    <span className="text-foreground text-sm font-medium">{skill.name}</span>
+          <div className="flex flex-col gap-y-6">
+            {DATA.skills.map((group, groupIdx) => (
+              <BlurFade
+                key={group.category}
+                delay={BLUR_FADE_DELAY * (10 + groupIdx * 0.5)}
+              >
+                <div className="flex flex-col gap-y-2.5">
+                  <h3 className="text-sm font-semibold text-muted-foreground tracking-tight">
+                    {group.category}
+                  </h3>
+                  <div className="flex flex-wrap gap-2">
+                    {group.skills.map((skill) => {
+                      const Icon = (skill as any).icon;
+                      return (
+                        <div
+                          key={skill.name}
+                          className="border bg-background border-border ring-2 ring-border/20 rounded-xl h-8 w-fit px-3.5 flex items-center gap-2"
+                        >
+                          {Icon && (
+                            <Icon className="size-4 rounded overflow-hidden object-contain" />
+                          )}
+                          <span className="text-foreground text-sm font-medium">
+                            {skill.name}
+                          </span>
+                        </div>
+                      );
+                    })}
                   </div>
-                </BlurFade>
-              );
-            })}
+                </div>
+              </BlurFade>
+            ))}
           </div>
         </div>
       </section>
