@@ -3,8 +3,27 @@ import { HomeIcon, NotebookIcon } from "lucide-react";
 import { ReactLight } from "@/components/ui/svgs/reactLight";
 import { NextjsIconDark } from "@/components/ui/svgs/nextjsIconDark";
 import { Typescript } from "@/components/ui/svgs/typescript";
+import { Tailwindcss } from "@/components/ui/svgs/tailwindcss";
+import { Shadcn } from "@/components/ui/svgs/shadcn";
+import { Radix } from "@/components/ui/svgs/radix";
+import { Html5 } from "@/components/ui/svgs/html5";
+import { Css3 } from "@/components/ui/svgs/css3";
 import { Nodejs } from "@/components/ui/svgs/nodejs";
+import { Express } from "@/components/ui/svgs/express";
+import { Prisma } from "@/components/ui/svgs/prisma";
+import { Supabase } from "@/components/ui/svgs/supabase";
 import { Postgresql } from "@/components/ui/svgs/postgresql";
+import { Postgis } from "@/components/ui/svgs/postgis";
+import { RestApi } from "@/components/ui/svgs/restapi";
+import { ReactNative } from "@/components/ui/svgs/reactNative";
+import { Expo } from "@/components/ui/svgs/expo";
+import { Vercel } from "@/components/ui/svgs/vercel";
+import { Cloudflare } from "@/components/ui/svgs/cloudflare";
+import { Resend } from "@/components/ui/svgs/resend";
+import { Sentry } from "@/components/ui/svgs/sentry";
+import { Github } from "@/components/ui/svgs/github";
+import { Figma } from "@/components/ui/svgs/figma";
+import { Git } from "@/components/ui/svgs/git";
 
 export const DATA = {
   name: "Oluwaferanmi Caleb Oyelowo",
@@ -24,42 +43,42 @@ export const DATA = {
         { name: "React", icon: ReactLight },
         { name: "Next.js (App Router)", icon: NextjsIconDark },
         { name: "TypeScript", icon: Typescript },
-        { name: "Tailwind CSS" },
-        { name: "shadcn/ui" },
-        { name: "Radix UI" },
-        { name: "HTML5" },
-        { name: "CSS3" },
+        { name: "Tailwind CSS", icon: Tailwindcss },
+        { name: "shadcn/ui", icon: Shadcn },
+        { name: "Radix UI", icon: Radix },
+        { name: "HTML5", icon: Html5 },
+        { name: "CSS3", icon: Css3 },
       ],
     },
     {
       category: "Backend",
       skills: [
         { name: "Node.js", icon: Nodejs },
-        { name: "Express" },
-        { name: "Prisma" },
-        { name: "Supabase" },
+        { name: "Express", icon: Express },
+        { name: "Prisma", icon: Prisma },
+        { name: "Supabase", icon: Supabase },
         { name: "PostgreSQL", icon: Postgresql },
-        { name: "PostGIS" },
-        { name: "REST APIs" },
+        { name: "PostGIS", icon: Postgis },
+        { name: "REST APIs", icon: RestApi },
       ],
     },
     {
       category: "Mobile",
       skills: [
-        { name: "React Native" },
-        { name: "Expo" },
+        { name: "React Native", icon: ReactNative },
+        { name: "Expo", icon: Expo },
       ],
     },
     {
       category: "Infrastructure & Tools",
       skills: [
-        { name: "Vercel" },
-        { name: "Cloudflare" },
-        { name: "Resend" },
-        { name: "Sentry" },
-        { name: "GitHub" },
-        { name: "Figma" },
-        { name: "Git" },
+        { name: "Vercel", icon: Vercel },
+        { name: "Cloudflare", icon: Cloudflare },
+        { name: "Resend", icon: Resend },
+        { name: "Sentry", icon: Sentry },
+        { name: "GitHub", icon: Github },
+        { name: "Figma", icon: Figma },
+        { name: "Git", icon: Git },
       ],
     },
   ],
