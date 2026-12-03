@@ -1,0 +1,43 @@
+---
+title: "Designing Admin-Controlled Daily Activities Without Making Them Complicated"
+publishedAt: "2026-12-03"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "A look at making daily prompts and daily challenges interchangeable through a clear activity model and predictable scheduling."
+image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=1200&h=630&fit=crop"
+---
+
+A daily feature sounds simple until a product has more than one kind of daily activity. If a community can have a prompt on one day and a challenge on another, the system needs a clear answer to a basic question: what is today's activity?
+
+For YRDLY, the product direction is to let administrators choose the activity for each day. Some days can feature a daily prompt; other days can feature a daily challenge. The two should be alternatives in the daily slot, not competing features that happen to publish at the same time.
+
+## Model the daily slot first
+
+Rather than building two independent schedulers that each decide what to publish, it is useful to model a daily activity assignment. That assignment identifies the date, the activity type, and the selected prompt or challenge.
+
+The key invariant is that a date has one active daily activity. The system can enforce that rule at the data layer, not merely rely on an admin interface to avoid duplicate selections.
+
+## Keep content separate from scheduling
+
+A prompt and a challenge have different content fields and participation rules. They should remain distinct content types. The schedule, however, can reference either one through a common activity assignment.
+
+This separation keeps the content model honest while giving the application one predictable way to ask for today's activity.
+
+## Let administrators make the editorial decision
+
+The admin workflow should make the choice explicit. An administrator selects the date, chooses whether it is a prompt or a challenge, and selects the corresponding content. The interface should show the existing assignment and prevent accidental conflicts.
+
+It should also make changes understandable. If an assignment is replaced, the system needs a deliberate policy for existing responses, notifications, and historical records. Quietly changing the meaning of an activity after people have participated can create confusion.
+
+## Preserve participation context
+
+A response to a prompt should remain connected to that prompt. A challenge submission should remain connected to the challenge and its requirements. Treating every response as a generic feed post loses useful context and makes it harder to show participants what they are responding to.
+
+Notifications should also resolve to the selected activity, with a safe fallback if the content is no longer available.
+
+## Make the rule easy to test
+
+The most important cases are straightforward to state: one assignment per date, only the selected type is active, the correct activity appears to users, responses attach to the right content, and changing a future assignment does not corrupt past participation.
+
+A small, explicit model makes these behaviours easier to implement and verify.
+
+The broader lesson is that interchangeable features do not need to be collapsed into one complicated content type. Keep their differences where they matter, share the scheduling concept where it helps, and make the product's daily decision unambiguous.

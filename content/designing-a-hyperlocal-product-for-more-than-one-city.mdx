@@ -1,0 +1,39 @@
+---
+title: "Designing a Hyperlocal Product for More Than One City"
+publishedAt: "2026-07-20"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "Why location-aware products need a geographic model that can grow beyond a single launch city."
+image: "https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?w=1200&h=630&fit=crop"
+---
+
+Location is easy to treat as a filter: ask for a user's coordinates, calculate what is nearby, and show a list. That approach works for a prototype. It becomes less convincing when the product is meant to serve different neighbourhoods, towns, and cities with their own boundaries and communities.
+
+Working on YRDLY has pushed me to think about location as part of the product's foundation rather than a small feature attached to a map.
+
+## Nearby is a product decision
+
+Nearby sounds universal, but it is not. A useful radius in a dense urban area may be a poor fit somewhere with a different population density or transport pattern. A person may also care more about their ward, neighbourhood, or local government area than an arbitrary distance.
+
+That means a location-aware product needs to understand more than latitude and longitude. It needs a geographic hierarchy that can translate coordinates into meaningful places and let the experience use those places consistently.
+
+## Model geography deliberately
+
+For YRDLY, the geographic work includes Nigerian ward-level coverage and broader administrative areas. The system uses PostGIS-backed geographic data alongside distance-based calculations. The important architectural idea is to separate the geographic source of truth from the interface that consumes it.
+
+A map, a nearby marketplace feed, an events page, and a business directory may all need location context. They should not each invent their own interpretation of a user's area.
+
+## Do not make the map the whole experience
+
+Maps are useful, but not every task is a map task. Someone looking for a nearby service may prefer a readable list. Someone browsing events may want dates and categories first. A community feed may need local relevance without showing a map at all.
+
+Location should improve discovery without forcing every user into the same visual pattern.
+
+## Think beyond the first launch
+
+A product launched in one city can accidentally encode that city's assumptions into its data model, defaults, and copy. Expanding later then becomes a migration project rather than a configuration exercise.
+
+I try to ask early: can this model represent a new city without special-case code? Can a user change their local area? What happens when precise location is unavailable? Can the product still provide a useful experience?
+
+Building for more than one city does not mean building every feature on day one. It means avoiding decisions that make the next city unnecessarily difficult.
+
+The larger lesson is simple: in a hyperlocal product, geography is not just metadata. It is part of the domain model.

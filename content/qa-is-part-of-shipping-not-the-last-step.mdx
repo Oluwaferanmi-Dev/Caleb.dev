@@ -1,0 +1,47 @@
+---
+title: "QA Is Part of Shipping, Not the Last Step"
+publishedAt: "2026-11-20"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "A practical approach to feature ownership, isolated testing, regression coverage, and release confidence."
+image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=1200&h=630&fit=crop"
+---
+
+When a feature is ready for testing, the first question should not be whether the screen opens. It should be whether someone can complete the intended task, and what happens when they do something unexpected.
+
+That shift changes how I think about quality assurance. QA is not a final ceremony after implementation. It is part of how a feature is designed and delivered.
+
+## Give tests a clear owner and scope
+
+When several features land together, asking one tester to explore everything can produce shallow coverage. A better approach is to give each tester a focused feature and a clear checklist.
+
+The checklist should describe the expected outcome, not dictate every tap. It should cover the happy path, validation, permissions, failure states, and the way the feature interacts with existing functionality.
+
+## Test the whole journey
+
+A cart feature is not fully tested by adding an item. The tester should check quantity changes, removal, persistence, unavailable items, and the next step in checkout.
+
+A group feature is not fully tested by creating a group. Membership, visibility, leaving, and access boundaries matter too.
+
+Thinking in journeys makes gaps more visible than checking isolated screens.
+
+## Keep regression in the picture
+
+New code can affect existing behaviour. A mobile navigation change may hide an action. A data model change may alter an old feed. A notification update may change deep-link routing.
+
+A small regression checklist for critical product paths can catch these issues before release. Automated tests should cover repeatable rules, while human testers explore usability and unexpected combinations.
+
+## Separate confidence from assumptions
+
+Trust in an implementation is not the same as evidence that it works. A successful build confirms that the code compiled; it does not prove that the feature behaves correctly on a real device.
+
+Release confidence comes from several signals: code review, automated checks, device testing, clear acceptance criteria, and a known list of limitations.
+
+## Make findings actionable
+
+A useful bug report includes the device and app version, steps to reproduce, expected behaviour, actual behaviour, and evidence where possible. A reproducible sequence gives the engineer somewhere to start.
+
+## Quality is a team habit
+
+The strongest QA process is one where engineers think about testability while building, testers understand the intended user journey, and release decisions are based on evidence.
+
+Shipping faster is valuable. Shipping with fewer surprises is better.

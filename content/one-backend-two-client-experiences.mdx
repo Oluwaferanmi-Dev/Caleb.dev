@@ -1,0 +1,41 @@
+---
+title: "One Backend, Two Client Experiences: Lessons from Web and Mobile"
+publishedAt: "2026-08-05"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "What it takes to keep a Next.js web app and an Expo mobile app aligned as a product grows."
+image: "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&h=630&fit=crop"
+---
+
+Supporting a web application and a mobile application is not simply a matter of making the same screens smaller. The platforms have different interaction patterns, lifecycle constraints, and expectations. The challenge is to keep the product coherent without pretending that every experience should be identical.
+
+On YRDLY, the web experience is built with Next.js while the mobile application uses Expo and React Native. Both need to work with the same product concepts and backend services.
+
+## Share the rules, not necessarily the UI
+
+The most important things to keep consistent are business rules, data contracts, and permissions. A marketplace listing should not mean one thing on web and another on mobile. A user should not gain a capability simply because they switched clients.
+
+That does not mean sharing every component. A desktop layout may use a wide navigation rail, while a phone needs compact navigation and touch-friendly controls. Reusing the same visual component everywhere can create more friction than it removes.
+
+## Make API contracts predictable
+
+When multiple clients consume the same backend, changes need to be deliberate. A field rename or a change in status semantics can break a mobile release that is already installed on someone's device.
+
+Clear response shapes, sensible defaults, and backward-compatible changes make this easier. It is worth treating the API as a contract with clients that may not update at the same time.
+
+## Platform details deserve first-class attention
+
+Mobile introduces permissions, push notifications, deep links, app lifecycle behaviour, and network conditions that are less visible in a desktop browser. The web has its own concerns, including responsive layouts, browser navigation, and installable PWA behaviour.
+
+These differences should be explicit in the architecture and in the test plan. A feature is not complete just because its primary screen renders on both platforms.
+
+## Test the journeys users actually take
+
+A useful cross-platform test does more than open a page. It follows a real journey: sign in, discover something, take an action, return later, and confirm that the state is still correct.
+
+The same scenario should be considered on each supported client, while allowing for platform-specific steps. This catches gaps that isolated component tests can miss.
+
+## The balance I aim for
+
+A shared backend gives a product consistency and leverage. Platform-specific interfaces give users an experience that feels native to the device they are holding.
+
+The goal is not maximum code reuse. It is minimum behavioural drift with the right amount of platform-specific care.

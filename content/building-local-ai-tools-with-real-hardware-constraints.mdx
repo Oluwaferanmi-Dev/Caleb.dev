@@ -1,0 +1,41 @@
+---
+title: "Building Local AI Tools Around Real Hardware Constraints"
+publishedAt: "2026-10-20"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "What desktop AI development teaches us about GPU memory, model tiers, installation, and honest system requirements."
+image: "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&h=630&fit=crop"
+---
+
+A local AI application has a different promise from a hosted AI service. Users are not only evaluating the quality of the output; they are also asking whether the software will run on their own machine, how long generation takes, and what hardware they need.
+
+While working on OwnGen, a Windows desktop image-generation application for NVIDIA GPUs, I have had to think about those questions as product requirements rather than implementation details.
+
+## Hardware is part of the user experience
+
+A model that performs well on a high-end GPU may be unusable on a machine with limited VRAM. If the application ignores that difference, users discover the problem only after downloading a large installer and waiting for a generation that never completes.
+
+A minimum requirement should be honest and testable. OwnGen's target baseline includes NVIDIA hardware with at least 4 GB of VRAM, which makes model selection and memory management especially important.
+
+## Model tiers are a product decision
+
+Different model families have different quality, speed, and memory characteristics. A lightweight option can make the application accessible to more machines, while larger models may offer better results on stronger hardware.
+
+The application should help users understand these trade-offs instead of presenting every model as equally suitable. Compatibility checks, clear model descriptions, and sensible defaults can prevent frustrating first runs.
+
+## Installation is part of the product
+
+A desktop AI tool may need to download model files, verify them, manage disk space, and recover from interrupted downloads. These are not glamorous features, but they determine whether a user can get started.
+
+The installer should explain what is being installed and where large files will live. Errors should offer a next step rather than a stack trace.
+
+## Local does not mean effortless
+
+Running inference locally can offer more control over data and avoid a per-generation hosted service cost. It also means the application must account for driver compatibility, memory pressure, disk space, and machine performance.
+
+A good desktop experience should detect what it can, communicate what it cannot guarantee, and fail gracefully when a system falls below requirements.
+
+## Design for the machine people actually own
+
+The most impressive demo is not necessarily the most useful product. A local AI application succeeds when its supported hardware range is clear, its defaults are realistic, and users can understand why a particular model is or is not suitable for their computer.
+
+That is the engineering mindset I want to keep: build around real constraints, not idealised development machines.

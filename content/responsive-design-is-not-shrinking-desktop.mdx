@@ -1,0 +1,41 @@
+---
+title: "Responsive Design Is Not Shrinking Desktop"
+publishedAt: "2026-11-05"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "How mobile-first product work changes navigation, touch targets, information hierarchy, and testing."
+image: "https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=1200&h=630&fit=crop"
+---
+
+A desktop interface can often be made to fit a phone by reducing widths and stacking columns. That does not mean the result is comfortable to use.
+
+Mobile-first work has made me pay more attention to the order in which information appears, the size of interactive targets, and the number of decisions a screen asks someone to make at once.
+
+## Start with the user's task
+
+A phone screen has limited space, but the bigger constraint is attention. If the primary action is buried below several secondary cards, the interface is technically responsive but still difficult to use.
+
+I prefer to identify the main task on each screen and give it a clear place in the hierarchy. Secondary actions can remain available without competing for equal attention.
+
+## Navigation needs a different rhythm
+
+Desktop navigation can expose several destinations at once. On mobile, persistent top and bottom navigation can make the most important destinations easier to reach, but only if the labels and icons are clear and the layout does not consume too much space.
+
+The goal is not to copy a familiar pattern blindly. It is to make movement through the product predictable.
+
+## Touch targets are functional design
+
+Small text links and tightly packed icons may be acceptable with a mouse. They become frustrating when someone is tapping with a thumb while moving through a busy day.
+
+Spacing, hit areas, contrast, and feedback all affect whether an interaction feels reliable. These details are usability requirements, not decoration.
+
+## Test real widths and real journeys
+
+A page that looks good in one emulator size may still break on a smaller phone or when content is longer than expected. Responsive checks should include narrow widths, large text, empty states, loading states, and forms with validation errors.
+
+It is also worth testing complete journeys. Can someone find a listing, add it to a cart, and understand what happens next without switching to a desktop?
+
+## Avoid the one-size-fits-all component
+
+Shared components are valuable, but sometimes a mobile-specific layout is the simpler and clearer solution. The right abstraction is the one that preserves behaviour and reduces maintenance—not necessarily the one that produces the fewest files.
+
+Responsive design is successful when the product feels considered on every device. It is not a desktop page compressed until it fits.

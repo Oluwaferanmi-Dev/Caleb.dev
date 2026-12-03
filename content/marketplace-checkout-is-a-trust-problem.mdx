@@ -1,0 +1,43 @@
+---
+title: "Marketplace Checkout Is a Trust Problem, Not Just a Payment Form"
+publishedAt: "2026-08-20"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "Why marketplace payments need clear states, accountability, and dispute paths—not only a successful charge."
+image: "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=1200&h=630&fit=crop"
+---
+
+It is easy to think of checkout as the final screen in a shopping journey: collect payment details, process a charge, and show a success message. In a marketplace, that is only one part of the transaction.
+
+A buyer is trusting a seller they may never have met. The seller is trusting that payment is real and that the buyer will follow through. The platform is responsible for making the process understandable and providing a path when something goes wrong.
+
+That is why marketplace checkout is fundamentally a trust problem.
+
+## A payment confirmation is not an order lifecycle
+
+A successful payment does not mean an order has been fulfilled. There are several distinct events between payment and completion: the seller may need to prepare or ship an item, the buyer may need to confirm delivery, and either side may raise a concern.
+
+Treating all of this as one boolean status makes the system difficult to reason about. A clearer state model gives each stage a meaning and defines which transitions are allowed.
+
+For example, a marketplace flow may distinguish pending payment, paid, shipped, delivered, completed, and disputed. The exact states depend on the product, but the principle is to make the lifecycle explicit.
+
+## Make transitions deliberate
+
+A state machine is useful because it turns vague expectations into rules. Who can mark an order as shipped? Can a completed order become disputed? What happens if delivery is never confirmed? Which actions should be idempotent so that a repeated request does not create duplicate work?
+
+These questions belong in the domain logic, not scattered across button handlers.
+
+## Design the unhappy path
+
+The most important trust decisions often concern exceptions. A seller does not ship. A buyer says an item never arrived. A payment provider sends a delayed webhook. A user taps twice because the first response was slow.
+
+The product needs clear statuses and an auditable history so that users and support staff can understand what happened. A dispute path should be designed before the first dispute arrives.
+
+## Explain the process in plain language
+
+A technically correct payment flow can still feel unsafe if users cannot tell where their money is or what happens next. Every status should answer a practical question: has payment been confirmed, who needs to act, and what should happen after that?
+
+## The larger lesson
+
+Payments move money. Marketplace systems coordinate expectations between people. A reliable checkout experience needs both.
+
+I have come to see the transaction lifecycle as part of the product's trust infrastructure. When its rules are explicit and its communication is clear, users have a better chance of feeling confident before, during, and after a purchase.
