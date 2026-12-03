@@ -1,0 +1,43 @@
+---
+title: "Push Notifications Are a Product Journey, Not a Backend Checkbox"
+publishedAt: "2026-09-20"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "A practical look at delivery, deep links, permissions, and the full experience behind a notification."
+image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200&h=630&fit=crop"
+---
+
+It is tempting to call push notifications finished once a device receives a message. But delivery is only the beginning. The real test is what happens when someone taps the notification.
+
+Does the app open? Does it land on the right screen? Is the referenced content still available? Does the experience make sense if the user is signed out or the app has been closed for hours?
+
+These questions turn notifications from a backend task into a complete product journey.
+
+## Separate delivery from navigation
+
+A notification system has at least two responsibilities. The delivery layer sends a message to a device. The navigation layer interprets the payload and takes the user to the relevant destination.
+
+Keeping these concerns distinct makes failures easier to diagnose. A message can be delivered successfully while its deep link is wrong. Conversely, a correct route is not useful if the device never receives the notification.
+
+## Treat payloads as contracts
+
+A notification payload should identify the type of activity and the resource it refers to. The app can then resolve that information into a destination.
+
+This contract needs to be consistent across platforms and versions. Mobile applications may remain installed for a long time before users update them, so route handling should be defensive. Unknown or incomplete payloads should lead to a sensible fallback rather than a broken screen.
+
+## Test the cold-start path
+
+A notification can be tapped while the app is already open, running in the background, or fully closed. These are different lifecycle states and should be tested separately.
+
+The destination may also depend on authentication. If a user needs to sign in first, the app should preserve the intended destination and continue there after authentication.
+
+## Measure the experience, not just sends
+
+Useful observability includes more than the number of messages sent. Track delivery where available, opens, route resolution, and failures. Avoid placing sensitive message content in logs; identifiers and event types are usually enough to investigate behaviour.
+
+A notification that is delivered but never opened may be irrelevant, poorly timed, or unclear. A notification that is opened but lands on the wrong page is a navigation defect.
+
+## A better definition of done
+
+I now think of a notification as complete only when the intended user can receive it, understand why it matters, tap it, and reach the correct context.
+
+That definition is stricter than checking a provider dashboard—but it is much closer to what the user actually experiences.
