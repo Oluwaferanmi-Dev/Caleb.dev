@@ -1,0 +1,35 @@
+---
+title: "What Building a Multi-Role Tutoring Platform Taught Me About Product Architecture"
+publishedAt: "2026-07-05"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "Lessons from building separate experiences for administrators, tutors, students, and parents without losing sight of one coherent product."
+image: "https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200&h=630&fit=crop"
+---
+
+A product can look like one application from the outside and still contain several very different experiences underneath. I was reminded of this while working on Farrah Tutors, an invite-only tutoring platform with dedicated spaces for administrators, tutors, students, and parents.
+
+At first glance, the challenge sounds like building a few dashboards. In practice, the hard part is making sure each person sees the right information, can perform the right actions, and never has to understand another role's workflow just to complete a simple task.
+
+## Start with responsibilities, not screens
+
+It is tempting to begin a multi-role product by designing a dashboard for every user type. I find it more useful to start with responsibilities. An administrator needs oversight and management tools. A tutor needs to manage teaching-related work. A student needs a clear learning experience. A parent needs visibility into the parts of the journey that concern them.
+
+Writing these responsibilities down first helps prevent the interface from becoming a collection of unrelated pages. It also gives the engineering work a clearer shape: permissions, data relationships, and workflows can be designed around what each role is allowed to do.
+
+## Shared foundations, distinct experiences
+
+The roles may share users, sessions, classes, and other records, but they do not need identical interfaces. A shared foundation reduces duplication; role-specific experiences reduce confusion.
+
+This distinction matters in both the frontend and backend. Hiding a button is not authorization. Sensitive actions must be protected at the data and API layers as well as in the UI. The interface should make permissions understandable, while the backend remains the source of truth.
+
+## A product is more than its happy path
+
+The useful questions often appear after the first successful interaction. What happens when a tutor is unavailable? What should a parent see when information has not been added yet? How does an administrator correct a mistake? What does the product communicate when a workflow is paused?
+
+Empty states, loading states, and unavailable actions are part of the product—not finishing touches to postpone indefinitely.
+
+## What I carry forward
+
+Building a multi-role platform reinforced a principle I use across projects: model the real-world responsibilities before modelling the screens. A clean architecture should make the important rules explicit, and a good interface should make those rules easy to understand.
+
+The best multi-role products do not feel like four applications awkwardly joined together. They feel like one coherent service that understands who is using it and what they came to accomplish.
