@@ -1,0 +1,41 @@
+---
+title: "Choosing the Right Mobile Build Pipeline"
+publishedAt: "2026-12-02"
+author: "Oluwaferanmi Caleb Oyelowo"
+summary: "What I learned comparing managed mobile builds with GitHub Actions and newer CI options for a React Native app."
+image: "https://images.unsplash.com/photo-1556075798-4825dfaaf498?w=1200&h=630&fit=crop"
+---
+
+Mobile build pipelines are easy to underestimate until a team starts producing frequent Android and iOS releases. A build system affects feedback time, reproducibility, signing, artifact access, and the confidence developers have in every release.
+
+While evaluating build options for YRDLY's Expo and React Native application, I wanted to compare more than feature lists. I wanted to understand how the tools behaved on the same codebase and how their outputs fit into the release process.
+
+## Compare equivalent work
+
+A fair comparison needs the same source commit, build profile, platform, and broadly equivalent configuration. Otherwise, the timings say more about the differences in the jobs than the tools themselves.
+
+In one comparison, a Blacksmith run completed in 17 minutes and 52 seconds, while a standard GitHub Actions run completed in 21 minutes and 16 seconds. That is a useful observation, but it is not a universal benchmark. Cache state, runner availability, queue time, dependency installation, and build configuration can all change the result.
+
+## Speed is only one dimension
+
+A pipeline also needs to produce the right artifacts. For Android, that may mean an APK for internal distribution and an AAB for Play Console submission. Production releases also require secure signing credentials and careful access controls.
+
+A fast build that produces the wrong artifact or exposes signing material is not an improvement.
+
+## Managed and custom workflows solve different problems
+
+Expo Application Services can reduce the amount of build infrastructure a team needs to maintain, especially when the project already uses Expo. GitHub Actions offers flexibility and keeps workflow definitions close to the repository. Alternative CI providers may offer different runner performance or pricing.
+
+The right choice depends on how much control the team needs and how much infrastructure it wants to own.
+
+## Make builds reproducible
+
+Pin tool versions where appropriate, keep secrets out of logs, document build profiles, and make artifacts easy to identify by commit and version. A release should be traceable back to the exact source that produced it.
+
+It is also worth separating internal testing builds from production-signed builds. The credentials and approval steps should reflect the risk of each output.
+
+## Choose for the whole release lifecycle
+
+The fastest successful build is an important data point, but the better pipeline is the one that supports repeatable builds, secure signing, accessible artifacts, clear failures, and a release process the team can maintain.
+
+The lesson from comparing tools is to measure your own workload. Benchmarks can help shortlist options; the actual project should decide.
