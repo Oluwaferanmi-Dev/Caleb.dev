@@ -242,7 +242,7 @@ export const DATA = {
     },
     {
       title: "Yrdly Mobile App",
-      href: "https://github.com/yrdly-ng/yrdly-mobile",
+      href: "https://play.google.com/store/apps/details?id=com.yrdly",
       dates: "Current",
       active: true,
       description:
@@ -256,6 +256,11 @@ export const DATA = {
         "Codemagic",
       ],
       links: [
+        {
+          type: "Google Play",
+          href: "https://play.google.com/store/apps/details?id=com.yrdly",
+          icon: <Icons.globe className="size-3" />,
+        },
         {
           type: "Source",
           href: "https://github.com/yrdly-ng/yrdly-mobile",
