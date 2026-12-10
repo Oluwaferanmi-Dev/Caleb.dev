@@ -181,20 +181,17 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "Yrdly",
+      title: "Yrdly Website",
       href: "https://yrdly.ng/",
       dates: "Current",
       active: true,
       description:
-        "Neighborhoods in Nigeria have no dedicated digital layer for local life, so residents rely on scattered WhatsApp groups and word of mouth to find trusted services, stay informed, or connect nearby. Yrdly is a multi-platform community ecosystem I designed and built from the ground up—a web app, a cross-platform mobile app, and a public marketing site, all sharing a common backend. Designed to scale across multiple local hubs, the platform streamlines service discovery and community updates for over 5,000 active neighborhood users while improving interaction response times by 60%.",
+        "Neighborhoods in Nigeria have no dedicated digital layer for local life, so residents rely on scattered WhatsApp groups and word of mouth to find trusted services, stay informed, or connect nearby. Yrdly is a multi-platform community ecosystem I designed and built from the ground up, made of a public website, a web app, and a native mobile app that share one Supabase backend. The public site covers discovery, marketplace and event previews, a blog, campaign results, newsletter signups, and trust and safety information, and sends visitors into the app. Across the platform it serves over 5,000 active neighborhood users and improved interaction response times by 60%.",
       technologies: [
-        "React",
-        "React Native",
         "Next.js",
         "TypeScript",
-        "Node.js",
-        "Supabase",
         "Tailwind CSS",
+        "Supabase",
         "Vercel",
       ],
       links: [
@@ -203,8 +200,100 @@ export const DATA = {
           href: "https://yrdly.ng/",
           icon: <Icons.globe className="size-3" />,
         },
+        {
+          type: "Source",
+          href: "https://github.com/yrdly-ng/yrdly",
+          icon: <Icons.github className="size-3" />,
+        },
       ],
-      image: "/project images/yrdly.png",
+      image: "/project images/yrdly-website.webp",
+      video: "",
+    },
+    {
+      title: "Yrdly Web App",
+      href: "https://app.yrdly.ng/",
+      dates: "Current",
+      active: true,
+      description:
+        "The authenticated Yrdly product: a neighborhood social feed, community discovery, a local marketplace with escrow checkout, events and ticketing, business catalogs and service bookings, messaging, notifications, safety and moderation tools, and admin flows. Payments run through Payluk escrow, where funds are held until delivery is confirmed, and disputes are raised directly against the transaction. Covered by Playwright end-to-end QA and monitored with Sentry and PostHog.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "Playwright",
+        "Sentry",
+      ],
+      links: [
+        {
+          type: "Web App",
+          href: "https://app.yrdly.ng/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/yrdly-ng/yrdly-app",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/project images/yrdly-webapp.webp",
+      video: "",
+    },
+    {
+      title: "Yrdly Mobile App",
+      href: "https://github.com/yrdly-ng/yrdly-mobile",
+      dates: "Current",
+      active: true,
+      description:
+        "The native iOS and Android client for Yrdly, built with Expo and React Native on the same backend as the web app. It brings the local feed, marketplace listings and checkout, events and tickets, business catalogs and bookings, communities, messaging, push notifications, offline caching, and account safety tools to a phone. Shown here is the store-listing artwork for the App Store and Google Play submissions.",
+      technologies: [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Supabase",
+        "EAS",
+        "Codemagic",
+      ],
+      links: [
+        {
+          type: "Source",
+          href: "https://github.com/yrdly-ng/yrdly-mobile",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/project images/yrdly-mobile.webp",
+      video: "",
+    },
+    {
+      title: "OwnGen",
+      href: "https://owngen-marketing.vercel.app",
+      dates: "Nov 2026 - Present",
+      active: true,
+      description:
+        "OwnGen is a local AI image studio for Windows that turns a prompt into an image on the user's own NVIDIA GPU, so prompts and artwork never leave the machine. I built the prelaunch marketing site (features, how it works, system requirements, pricing, FAQ, and policy pages) and a Windows desktop prototype that runs Stable Diffusion locally through an Electron and React interface with a Python generation engine. The product is pre-launch, with hardware testing and checkout still to finish.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Tailwind CSS",
+        "Electron",
+        "Python",
+        "Vercel",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://owngen-marketing.vercel.app",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Desktop",
+          href: "https://github.com/Oluwaferanmi-Dev/owngen-desktop",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/project images/owngen.webp",
       video: "",
     },
     {
