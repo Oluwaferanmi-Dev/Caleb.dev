@@ -105,13 +105,13 @@ export default function Page() {
       <section id="testimonials">
         <BlurFade delay={BLUR_FADE_DELAY * 4}>
           <h2 className="text-xl font-bold">What clients say</h2>
-          <div className="mt-6 grid gap-6">
+          <div className="mt-6 grid gap-4 sm:grid-cols-2">
             {DATA.testimonials.map((item) => (
               <figure
                 key={item.name}
-                className="rounded-xl border border-border p-6"
+                className="flex flex-col justify-between rounded-xl border border-border p-5"
               >
-                <blockquote className="text-pretty leading-relaxed">
+                <blockquote className="text-pretty text-[15px] leading-relaxed">
                   “{item.quote}”
                 </blockquote>
                 <figcaption className="mt-4 text-sm">

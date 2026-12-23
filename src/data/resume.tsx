@@ -83,9 +83,33 @@ export const DATA = {
       demo: { href: "#projects", label: "See the projects" },
     },
   ],
-  // Clients' own words, added only once each person has confirmed their quote.
-  // The section stays hidden while this list is empty.
-  testimonials: [] as { quote: string; name: string; role: string }[],
+  // Clients' own words. Shorten if needed, but never reword or invent.
+  testimonials: [
+    {
+      quote:
+        "We needed a centralised platform to manage our tutoring business. We now have a comprehensive tutoring management platform with dedicated portals for administrators, tutors, students and parents. He was professional, patient and attentive to our requirements.",
+      name: "Rumonat Oresegun",
+      role: "Founder, Farrah Tutors",
+    },
+    {
+      quote:
+        "We needed a reliable digital solution to establish our online presence and support the way we connect with customers. He was dedicated, approachable and willing to understand our vision. He demonstrated good technical problem-solving skills.",
+      name: "Osen Pogoson",
+      role: "Founder, Nurturly Care",
+    },
+    {
+      quote:
+        "We needed someone who could take that vision and turn it into a fully functional product. What started as an idea has become a real product serving users across Nigeria. He demonstrated exceptional commitment, technical ability and ownership.",
+      name: "Boluwatife Lasisi",
+      role: "Founder of YRDLY, where I lead development",
+    },
+    {
+      quote:
+        "We had an existing website that needed significant technical improvements. He was knowledgeable, thorough and willing to understand the technical challenges of the existing platform. He approached the work with a focus on improving the system and getting it ready for production.",
+      name: "Fadivah",
+      role: "Founder, Fadiva",
+    },
+  ],
   process: [
     {
       title: "Tell me the problem",
