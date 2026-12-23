@@ -32,14 +32,14 @@ export const DATA = {
   location: "Lagos, Nigeria",
   locationLink: "https://www.google.com/maps/place/Lagos",
   description:
-    "I build booking systems, online platforms and mobile apps for businesses in Nigeria and abroad.",
+    "I build ordering and booking systems, online platforms and mobile apps for restaurants, shops, schools and other businesses, in Nigeria and abroad.",
   summary:
-    "I'm a full-stack engineer in Lagos. I take products from the first idea to launch, then keep them running.\n\nI was the only engineer on Farrah Tutors, a tutoring platform with separate portals for admins, tutors, students and parents. I also built YRDLY's website, web app and mobile app, including a marketplace that holds each payment until delivery. Before that, I worked on client websites at KNFRMD Web Corp in Vancouver and led frontend work on LeanSite at FUNKASH Technology.\n\nI work mainly with Next.js, React Native, TypeScript and Supabase.",
+    "I'm a full-stack engineer in Lagos. I take products from the first idea to launch, then keep them running.\n\nI was the only engineer on Farrah Tutors, a tutoring platform with separate portals for admins, tutors, students and parents. I also built YRDLY's website, web app and mobile app, including a marketplace that holds each payment until delivery. Most recently I completed Fadiva's online store for its supermarket, café and restaurant in Abuja. Earlier, I worked on client websites at KNFRMD Web Corp in Vancouver and led frontend work on LeanSite at FUNKASH Technology.\n\nI work mainly with Next.js, React Native, TypeScript and Supabase.",
   services: [
     {
-      title: "Booking and ordering systems",
+      title: "Ordering and booking systems",
       description:
-        "Customers book, order and pay online. Your staff change prices, items and availability themselves.",
+        "For restaurants, cafés, supermarkets and service businesses. Customers order, book and pay online, and your staff change prices, items and availability themselves.",
     },
     {
       title: "Portals and dashboards",
@@ -180,7 +180,7 @@ export const DATA = {
       start: "2020",
       end: "Present",
       description:
-        "Build websites, web apps and mobile apps for clients, from planning to launch and maintenance. Projects include Farrah Tutors, Nurturly Care and Street Priests.",
+        "Build websites, web apps and mobile apps for clients, from planning to launch and maintenance. Projects include Farrah Tutors, Fadiva, Nurturly Care and Street Priests.",
     },
   ],
   education: [
@@ -224,7 +224,28 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/project images/farrahtutors.png",
+      image: "/project images/farrahtutors.webp",
+      video: "",
+    },
+    {
+      title: "Fadiva",
+      href: "",
+      dates: "Dec 2026",
+      active: true,
+      description:
+        "An online store for a supermarket, café and restaurant in Abuja. Customers fill one cart from all three, then pay online, by bank transfer or after ordering on WhatsApp, for delivery or pickup. Staff manage products, prices, stock and orders from their own dashboard. I took over the project and completed it.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "PostgreSQL",
+        "Prisma",
+        "Monnify",
+        "Tailwind CSS",
+      ],
+      links: [
+      ],
+      image: "/project images/fadiva.webp",
       video: "",
     },
     {
