@@ -101,6 +101,27 @@ export default function Page() {
           <ProjectsSection />
         </BlurFade>
       </section>
+      <section id="testimonials">
+        <BlurFade delay={BLUR_FADE_DELAY * 4}>
+          <h2 className="text-xl font-bold">What clients say</h2>
+          <div className="mt-6 grid gap-6">
+            {DATA.testimonials.map((item) => (
+              <figure
+                key={item.name}
+                className="rounded-xl border border-border p-6"
+              >
+                <blockquote className="text-pretty leading-relaxed">
+                  “{item.quote}”
+                </blockquote>
+                <figcaption className="mt-4 text-sm">
+                  <span className="font-semibold">{item.name}</span>
+                  <span className="block text-muted-foreground">{item.role}</span>
+                </figcaption>
+              </figure>
+            ))}
+          </div>
+        </BlurFade>
+      </section>
       <section id="process">
         <BlurFade delay={BLUR_FADE_DELAY * 4}>
           <h2 className="text-xl font-bold">How we work together</h2>
