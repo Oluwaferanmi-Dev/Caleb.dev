@@ -101,6 +101,7 @@ export default function Page() {
           <ProjectsSection />
         </BlurFade>
       </section>
+      {DATA.testimonials.length > 0 && (
       <section id="testimonials">
         <BlurFade delay={BLUR_FADE_DELAY * 4}>
           <h2 className="text-xl font-bold">What clients say</h2>
@@ -122,6 +123,7 @@ export default function Page() {
           </div>
         </BlurFade>
       </section>
+      )}
       <section id="process">
         <BlurFade delay={BLUR_FADE_DELAY * 4}>
           <h2 className="text-xl font-bold">How we work together</h2>

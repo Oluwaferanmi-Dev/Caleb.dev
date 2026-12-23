@@ -83,15 +83,9 @@ export const DATA = {
       demo: { href: "#projects", label: "See the projects" },
     },
   ],
-  // Clients' own words. Shorten if needed, but never reword or invent.
-  testimonials: [
-    {
-      quote:
-        "We needed someone who could take the idea from concept to a fully functional web and mobile application. We now have a functional platform with a marketplace, business directory, events, community features, messaging and safety alerts. He demonstrated strong technical knowledge, ownership and dedication.",
-      name: "Boluwatife Lasisi",
-      role: "Founder of YRDLY, where I lead development",
-    },
-  ],
+  // Clients' own words, added only once each person has confirmed their quote.
+  // The section stays hidden while this list is empty.
+  testimonials: [] as { quote: string; name: string; role: string }[],
   process: [
     {
       title: "Tell me the problem",
