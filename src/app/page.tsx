@@ -3,13 +3,13 @@ import BlurFade from "@/components/magicui/blur-fade";
 import BlurFadeText from "@/components/magicui/blur-fade-text";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { DATA } from "@/data/resume";
-import Link from "next/link";
 import Markdown from "react-markdown";
 import ContactSection from "@/components/section/contact-section";
 
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
-import { ArrowUpRight, FileText, Mail } from "lucide-react";
+import VideosSection from "@/components/section/videos-section";
+import { ArrowUpRight, FileText, Mail, MessageCircle } from "lucide-react";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -33,22 +33,31 @@ export default function Page() {
               />
               <BlurFade delay={BLUR_FADE_DELAY * 2} className="pt-1 flex flex-wrap gap-2">
                 <a
-                  href={DATA.contact.social.email.url}
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 transition-colors px-3 py-1.5 rounded-lg w-fit shadow-xs"
+                  href={DATA.contact.whatsapp}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 transition-colors px-3.5 py-2.5 rounded-lg w-fit shadow-xs"
                 >
-                  <Mail className="size-4" />
-                  <span>Email me about a project</span>
+                  <MessageCircle className="size-4" />
+                  <span>Message me on WhatsApp</span>
                 </a>
-                <Link
+                <a
+                  href={DATA.contact.social.email.url}
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground border border-border bg-background hover:bg-muted transition-colors px-3.5 py-2.5 rounded-lg w-fit shadow-xs"
+                >
+                  <Mail className="size-4 text-muted-foreground" />
+                  <span>Email</span>
+                </a>
+                <a
                   href={DATA.contact.social.Resume.url}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium text-foreground hover:text-primary transition-colors border border-border bg-background hover:bg-muted px-3 py-1.5 rounded-lg w-fit shadow-xs"
+                  className="inline-flex items-center gap-1.5 text-sm font-medium text-foreground hover:text-primary transition-colors border border-border bg-background hover:bg-muted px-3.5 py-2.5 rounded-lg w-fit shadow-xs"
                 >
                   <FileText className="size-4 text-muted-foreground" />
-                  <span>View Resume</span>
+                  <span>CV</span>
                   <ArrowUpRight className="size-3.5 text-muted-foreground" />
-                </Link>
+                </a>
               </BlurFade>
             </div>
             <BlurFade delay={BLUR_FADE_DELAY} className="order-1 md:order-2">
@@ -59,6 +68,11 @@ export default function Page() {
             </BlurFade>
           </div>
         </div>
+      </section>
+      <section id="videos">
+        <BlurFade delay={BLUR_FADE_DELAY * 2.5}>
+          <VideosSection />
+        </BlurFade>
       </section>
       <section id="services">
         <div className="flex min-h-0 flex-col gap-y-6">
@@ -79,11 +93,36 @@ export default function Page() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 text-sm text-muted-foreground">
-              You get a written scope and a fixed price before any work starts.
-            </p>
           </BlurFade>
         </div>
+      </section>
+      <section>
+        <BlurFade delay={BLUR_FADE_DELAY * 11}>
+          <ProjectsSection />
+        </BlurFade>
+      </section>
+      <section id="process">
+        <BlurFade delay={BLUR_FADE_DELAY * 4}>
+          <h2 className="text-xl font-bold">How we work together</h2>
+          <ol className="mt-6 grid gap-6 sm:grid-cols-2">
+            {DATA.process.map((step, index) => (
+              <li key={step.title} className="flex gap-3">
+                <span
+                  aria-hidden
+                  className="flex size-8 flex-none items-center justify-center rounded-full bg-primary text-sm font-semibold text-primary-foreground"
+                >
+                  {index + 1}
+                </span>
+                <div>
+                  <h3 className="font-semibold leading-8">{step.title}</h3>
+                  <p className="text-sm text-pretty leading-relaxed text-muted-foreground">
+                    {step.description}
+                  </p>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </BlurFade>
       </section>
       <section id="about">
         <div className="flex min-h-0 flex-col gap-y-4">
@@ -120,12 +159,7 @@ export default function Page() {
                 key={education.school}
                 delay={BLUR_FADE_DELAY * 8 + index * 0.05}
               >
-                <Link
-                  href={education.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-x-3 justify-between group"
-                >
+                <div className="flex items-center gap-x-3 justify-between">
                   <div className="flex items-center gap-x-3 flex-1 min-w-0">
                     {education.logoUrl ? (
                       <img
@@ -139,7 +173,6 @@ export default function Page() {
                     <div className="flex-1 min-w-0 flex flex-col gap-0.5">
                       <div className="font-semibold leading-none flex items-center gap-2">
                         {education.school}
-                        <ArrowUpRight className="h-3.5 w-3.5 text-muted-foreground opacity-0 -translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 transition-all duration-200" aria-hidden />
                       </div>
                       <div className="font-sans text-sm text-muted-foreground">
                         {education.degree}
@@ -151,7 +184,7 @@ export default function Page() {
                       {education.start} - {education.end}
                     </span>
                   </div>
-                </Link>
+                </div>
               </BlurFade>
             ))}
           </div>
@@ -196,12 +229,6 @@ export default function Page() {
           </div>
         </div>
       </section>
-      <section id="projects">
-        <BlurFade delay={BLUR_FADE_DELAY * 11}>
-          <ProjectsSection />
-        </BlurFade>
-      </section>
-
       <section id="contact">
         <BlurFade delay={BLUR_FADE_DELAY * 16}>
           <ContactSection />

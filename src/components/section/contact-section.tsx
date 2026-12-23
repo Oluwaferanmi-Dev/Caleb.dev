@@ -1,10 +1,9 @@
 "use client";
 
-import Link from "next/link";
 import { useState } from "react";
 import { FlickeringGrid } from "@/components/magicui/flickering-grid";
 import { DATA } from "@/data/resume";
-import { Mail, Check, Copy } from "lucide-react";
+import { Check, Copy, Mail, MessageCircle } from "lucide-react";
 
 export default function ContactSection() {
   const [copied, setCopied] = useState(false);
@@ -36,33 +35,34 @@ export default function ContactSection() {
           Tell me what you need
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Send me the problem you want solved, any deadline and a rough budget. You can also message me on{" "}
-          <Link
-            href={DATA.contact.social.X.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
-          >
-            X
-          </Link>
-          .
+          Send me the problem you want solved, any deadline and a rough budget.
+          A voice note is fine.
         </p>
 
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-md pt-2">
+        <div className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-xl flex-wrap pt-2">
+          <a
+            href={DATA.contact.whatsapp}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors shadow-sm w-full sm:w-auto justify-center"
+          >
+            <MessageCircle className="size-4" />
+            <span>WhatsApp {DATA.contact.tel}</span>
+          </a>
           <a
             href={`mailto:${DATA.contact.email}`}
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-primary text-primary-foreground text-sm font-medium hover:bg-primary/90 transition-colors shadow-sm w-full sm:w-auto justify-center"
+            className="inline-flex items-center gap-2 px-5 py-3 rounded-xl border border-border bg-background hover:bg-muted text-foreground text-sm font-medium transition-colors w-full sm:w-auto justify-center"
           >
-            <Mail className="size-4" />
-            <span>Send Email</span>
+            <Mail className="size-4 text-muted-foreground" />
+            <span>Send an email</span>
           </a>
           <button
             onClick={handleCopy}
             type="button"
-            className="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl border border-border bg-background hover:bg-muted text-foreground text-sm font-medium transition-colors w-full sm:w-auto justify-center"
+            className="inline-flex items-center gap-2 px-4 py-3 rounded-xl border border-border bg-background hover:bg-muted text-foreground text-sm font-medium transition-colors w-full sm:w-auto justify-center"
           >
             {copied ? <Check className="size-4 text-green-500" /> : <Copy className="size-4 text-muted-foreground" />}
-            <span>{copied ? "Copied Email!" : DATA.contact.email}</span>
+            <span>{copied ? "Copied" : DATA.contact.email}</span>
           </button>
         </div>
       </div>

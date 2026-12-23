@@ -23,12 +23,12 @@ const geistMono = Geist_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL(DATA.url),
   title: {
-    default: DATA.name,
+    default: "Oluwaferanmi Oyelowo | Ordering, booking and business apps",
     template: `%s | ${DATA.name}`,
   },
   description: DATA.description,
   openGraph: {
-    title: `${DATA.name}`,
+    title: "Oluwaferanmi Oyelowo builds ordering, booking and business apps",
     description: DATA.description,
     url: DATA.url,
     siteName: `${DATA.name}`,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     },
   },
   twitter: {
-    title: `${DATA.name}`,
+    title: "Oluwaferanmi Oyelowo builds ordering, booking and business apps",
     card: "summary_large_image",
   },
   verification: {
@@ -71,6 +71,24 @@ export default function RootLayout({
         )}
       >
         <ThemeProvider attribute="class" defaultTheme="light">
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{
+              __html: JSON.stringify({
+                "@context": "https://schema.org",
+                "@type": "Person",
+                name: "Oluwaferanmi Caleb Oyelowo",
+                jobTitle: "Full-stack developer",
+                description: DATA.description,
+                url: DATA.url,
+                image: `${DATA.url}/profile.webp`,
+                email: `mailto:${DATA.contact.email}`,
+                telephone: DATA.contact.tel,
+                address: { "@type": "PostalAddress", addressLocality: "Lagos", addressCountry: "NG" },
+                sameAs: [DATA.contact.social.GitHub.url, DATA.contact.social.LinkedIn.url, "https://x.com/feranmi_sys"],
+              }),
+            }}
+          />
           <TooltipProvider delayDuration={0}>
             <div className="absolute inset-0 top-0 left-0 right-0 h-[100px] overflow-hidden z-0">
               <FlickeringGrid

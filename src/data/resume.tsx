@@ -57,7 +57,55 @@ export const DATA = {
         "I repair, redesign and maintain websites and apps that are already live.",
     },
   ],
-  avatarUrl: "/profile.JPG",
+  videos: [
+    {
+      title: "Online ordering",
+      description: "For restaurants, cafés and shops.",
+      src: "/videos/ordering.mp4",
+      poster: "/videos/ordering.webp",
+      length: "28 sec",
+      demo: { href: "/demos/ordering.html", label: "Try the ordering demo" },
+    },
+    {
+      title: "Appointment booking",
+      description: "For salons, clinics and anyone who takes bookings.",
+      src: "/videos/booking.mp4",
+      poster: "/videos/booking.webp",
+      length: "29 sec",
+      demo: { href: "/demos/booking.html", label: "Try the booking demo" },
+    },
+    {
+      title: "Work I have delivered",
+      description: "Fadiva, Farrah Tutors, Nurturly Care and YRDLY.",
+      src: "/videos/my-work.mp4",
+      poster: "/videos/my-work.webp",
+      length: "41 sec",
+      demo: { href: "#projects", label: "See the projects" },
+    },
+  ],
+  process: [
+    {
+      title: "Tell me the problem",
+      description:
+        "Send a message or voice note about what slows you down, such as orders lost in chats or bookings kept on paper.",
+    },
+    {
+      title: "Get a fixed price in writing",
+      description:
+        "I reply with what I will build, how long it takes and what it costs, before any work starts.",
+    },
+    {
+      title: "Try it before it goes live",
+      description:
+        "You get a private test version to use on your own phone, and we correct what doesn't fit how you work.",
+    },
+    {
+      title: "Launch, then keep it running",
+      description:
+        "I show your staff how to use it, and stay available for fixes and changes after launch.",
+    },
+  ],
+  avatarUrl: "/profile.webp",
   skills: [
     {
       category: "Frontend",
@@ -110,7 +158,9 @@ export const DATA = {
   ],
   contact: {
     email: "feranmioyelowo@gmail.com",
-    tel: "",
+    tel: "+234 702 614 6243",
+    whatsapp:
+      "https://wa.me/2347026146243?text=Hello%20Oluwaferanmi%2C%20I%20saw%20your%20portfolio%20and%20I%20need%20help%20with%20",
     social: {
       GitHub: {
         name: "GitHub",
@@ -171,12 +221,12 @@ export const DATA = {
         "Built responsive websites for clients in the nonprofit, music and business sectors, including donation and engagement features for Eden Restoration Program. Improved search visibility and page speed across client sites.",
     },
     {
-      company: "Freelance Full-Stack Developer",
+      company: "Self-employed",
       href: "",
       badges: [],
       location: "Remote",
       title: "Freelance Full-Stack Developer",
-      logoUrl: "",
+      logoUrl: "/profile.webp",
       start: "2020",
       end: "Present",
       description:
@@ -233,7 +283,7 @@ export const DATA = {
       dates: "Dec 2026",
       active: true,
       description:
-        "An online store for a supermarket, café and restaurant in Abuja. Customers fill one cart from all three, then pay online, by bank transfer or after ordering on WhatsApp, for delivery or pickup. Staff manage products, prices, stock and orders from their own dashboard. I took over the project and completed it.",
+        "An online store for a supermarket, café and restaurant in Abuja. Customers fill one cart from all three, then pay online, by bank transfer or after ordering on WhatsApp, for delivery or pickup. Staff manage products, prices, stock and orders from their own dashboard. I took over the project and completed it. It is in testing before launch.",
       technologies: [
         "Next.js",
         "React",
@@ -275,7 +325,7 @@ export const DATA = {
       dates: "Current",
       active: true,
       description:
-        "A neighbourhood app for Nigerian communities, with a local marketplace, events and tickets, business bookings and messaging. Marketplace payments are held until the buyer confirms delivery, and buyers can open a dispute. More than 700 people had signed up by November 2026.",
+        "A neighbourhood app for Nigerian communities, with a local marketplace, events and tickets, business bookings and messaging. Marketplace payments are held until the buyer confirms delivery, and buyers can open a dispute. I built the public website too. More than 700 people had signed up by November 2026.",
       technologies: [
         "Next.js",
         "React",
@@ -289,6 +339,11 @@ export const DATA = {
         {
           type: "Web App",
           href: "https://app.yrdly.ng/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Website",
+          href: "https://yrdly.ng/",
           icon: <Icons.globe className="size-3" />,
         },
         {
@@ -326,35 +381,6 @@ export const DATA = {
       video: "",
     },
     {
-      title: "YRDLY Website",
-      href: "https://yrdly.ng/",
-      dates: "Current",
-      active: true,
-      description:
-        "The public website for YRDLY. It introduces the product, previews marketplace listings and events, collects newsletter sign-ups, and brings visitors into the app.",
-      technologies: [
-        "Next.js",
-        "TypeScript",
-        "Tailwind CSS",
-        "Supabase",
-        "Vercel",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://yrdly.ng/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/yrdly-ng/yrdly",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/project images/yrdly-website.webp",
-      video: "",
-    },
-    {
       title: "Street Priests",
       href: "https://streetpriests.org",
       dates: "Aug 2025 - Nov 2025",
@@ -375,7 +401,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/project images/streetpriest.png",
+      image: "/project images/streetpriest.webp",
       video: "",
     },
     {
@@ -399,7 +425,7 @@ export const DATA = {
           icon: <Icons.globe className="size-3" />,
         },
       ],
-      image: "/project images/limpiar.png",
+      image: "/project images/limpiar.webp",
       video: "",
     },
     {
