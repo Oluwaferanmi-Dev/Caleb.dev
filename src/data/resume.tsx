@@ -77,8 +77,8 @@ export const DATA = {
     {
       title: "Work I have delivered",
       description: "Fadiva, Farrah Tutors, Nurturly Care and YRDLY.",
-      src: "/videos/my-work.mp4",
-      poster: "/videos/my-work.webp",
+      src: "/videos/work-delivered.mp4",
+      poster: "/videos/work-delivered.webp",
       length: "41 sec",
       demo: { href: "#projects", label: "See the projects" },
     },
