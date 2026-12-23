@@ -81,7 +81,7 @@ export default function RootLayout({
                 jobTitle: "Full-stack developer",
                 description: DATA.description,
                 url: DATA.url,
-                image: `${DATA.url}/profile.webp`,
+                image: `${DATA.url}/headshot.webp`,
                 email: `mailto:${DATA.contact.email}`,
                 telephone: DATA.contact.tel,
                 address: { "@type": "PostalAddress", addressLocality: "Lagos", addressCountry: "NG" },

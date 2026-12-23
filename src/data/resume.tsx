@@ -132,7 +132,7 @@ export const DATA = {
         "I show your staff how to use it, and stay available for fixes and changes after launch.",
     },
   ],
-  avatarUrl: "/profile.webp",
+  avatarUrl: "/headshot.webp",
   skills: [
     {
       category: "Frontend",
@@ -253,7 +253,7 @@ export const DATA = {
       badges: [],
       location: "Remote",
       title: "Freelance Full-Stack Developer",
-      logoUrl: "/profile.webp",
+      logoUrl: "/headshot.webp",
       start: "2020",
       end: "Present",
       description:
