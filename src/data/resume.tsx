@@ -32,9 +32,31 @@ export const DATA = {
   location: "Lagos, Nigeria",
   locationLink: "https://www.google.com/maps/place/Lagos",
   description:
-    "Full-stack engineer building web applications, mobile apps, and digital products that solve real-world problems.",
+    "I build booking systems, online platforms and mobile apps for businesses in Nigeria and abroad.",
   summary:
-    "I'm a full-stack engineer with a track record of taking products from idea to production. My path started in freelance development, working across industries before joining teams at KNFRMD Web Corp and FUNKASH Technology, where I built and shipped features for real users at scale.\n\nI specialize in modern web and mobile development, including React, Next.js, React Native, TypeScript, and Node.js, and I've built everything from community platforms and marketplaces to educational systems and business tools. I care about clean architecture and production-ready code, but I also pay close attention to product and design decisions, because the best software isn't just functional, it feels right to use. Whether I'm working solo or as part of a team, I bring the same standard: reliable, scalable, well-crafted work that solves a real problem.",
+    "I'm a full-stack engineer in Lagos. I take products from the first idea to launch, then keep them running.\n\nI was the only engineer on Farrah Tutors, a tutoring platform with separate portals for admins, tutors, students and parents. I also built YRDLY's website, web app and mobile app, including a marketplace that holds each payment until delivery. Before that, I worked on client websites at KNFRMD Web Corp in Vancouver and led frontend work on LeanSite at FUNKASH Technology.\n\nI work mainly with Next.js, React Native, TypeScript and Supabase.",
+  services: [
+    {
+      title: "Booking and ordering systems",
+      description:
+        "Customers book, order and pay online. Your staff change prices, items and availability themselves.",
+    },
+    {
+      title: "Portals and dashboards",
+      description:
+        "Separate logins for admins, staff and clients, with schedules, records and approvals in one place.",
+    },
+    {
+      title: "Mobile apps",
+      description:
+        "iPhone and Android apps that share the same accounts and data as your website.",
+    },
+    {
+      title: "Fixes, redesigns and upkeep",
+      description:
+        "I repair, redesign and maintain websites and apps that are already live.",
+    },
+  ],
   avatarUrl: "/profile.JPG",
   skills: [
     {
@@ -92,7 +114,7 @@ export const DATA = {
     social: {
       GitHub: {
         name: "GitHub",
-        url: "https://github.com/Oluwaferanmi.Dev",
+        url: "https://github.com/Oluwaferanmi-Dev",
         icon: Icons.github,
         navbar: true,
       },
@@ -129,12 +151,12 @@ export const DATA = {
       href: "",
       badges: [],
       location: "Remote",
-      title: "Frontend Developer",
+      title: "Full-Stack Developer",
       logoUrl: "/funkashlogo.png",
       start: "Jan 2025",
-      end: "Nov 2025",
+      end: "May 2026",
       description:
-        "Led front-end development of LeanSite AI, a platform connecting property managers with vetted cleaning agencies. Developed dedicated dashboards and workflows for property managers, cleaning agencies, and administrators. Built responsive and scalable interfaces using modern frontend technologies. Improved platform usability, maintainability, and performance.",
+        "Led frontend development of LeanSite (formerly Limpiar), a platform for property managers and cleaning agencies. Built the dashboards for admins, property managers, cleaners and agencies, and connected them to the booking, scheduling and job status APIs.",
     },
     {
       company: "KNFRMD WEB CORP.",
@@ -146,7 +168,7 @@ export const DATA = {
       start: "Feb 2023",
       end: "Oct 2024",
       description:
-        "Developed modern web applications using React, Next.js, and TypeScript. Integrated backend services and APIs to support dynamic user experiences. Optimized application performance and responsiveness across devices. Collaborated closely with designers and stakeholders to implement user-focused interfaces.",
+        "Built responsive websites for clients in the nonprofit, music and business sectors, including donation and engagement features for Eden Restoration Program. Improved search visibility and page speed across client sites.",
     },
     {
       company: "Freelance Full-Stack Developer",
@@ -158,7 +180,7 @@ export const DATA = {
       start: "2020",
       end: "Present",
       description:
-        "Delivered custom websites and web applications for businesses and organizations. Managed projects from planning and development through deployment and maintenance. Built scalable digital solutions tailored to client needs.",
+        "Build websites, web apps and mobile apps for clients, from planning to launch and maintenance. Projects include Farrah Tutors, Nurturly Care and Street Priests.",
     },
   ],
   education: [
@@ -181,12 +203,114 @@ export const DATA = {
   ],
   projects: [
     {
-      title: "Yrdly Website",
+      title: "Farrah Tutors",
+      href: "https://www.farrahtutors.com/",
+      dates: "Jan 2026 - Present",
+      active: true,
+      description:
+        "Farrah Tutors arranged lessons by phone and message. I built its online platform as the only engineer: a public website and separate portals for admins, tutors, students and parents. It covers booking, live online classes and shared whiteboards, and each role sees only what it needs. I still maintain it.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "Tailwind CSS",
+        "Vercel",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://www.farrahtutors.com/",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/project images/farrahtutors.png",
+      video: "",
+    },
+    {
+      title: "Nurturly Care",
+      href: "",
+      dates: "2026",
+      active: true,
+      description:
+        "A website and hiring system for a home-care agency in Houston, USA. Families send care enquiries online and caregivers apply with a resume. Staff move each applicant through the hiring stages on one board, and it connects to the agency's AxisCare care management software.",
+      technologies: [
+        "Next.js",
+        "TypeScript",
+        "Supabase",
+        "Contentful",
+        "AxisCare",
+        "Resend",
+        "Tailwind CSS",
+      ],
+      links: [
+      ],
+      image: "/project images/nurturly.webp",
+      video: "",
+    },
+    {
+      title: "YRDLY Web App",
+      href: "https://app.yrdly.ng/",
+      dates: "Current",
+      active: true,
+      description:
+        "A neighbourhood app for Nigerian communities, with a local marketplace, events and tickets, business bookings and messaging. Marketplace payments are held until the buyer confirms delivery, and buyers can open a dispute. More than 700 people had signed up by November 2026.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Supabase",
+        "PostGIS",
+        "Playwright",
+        "Sentry",
+      ],
+      links: [
+        {
+          type: "Web App",
+          href: "https://app.yrdly.ng/",
+          icon: <Icons.globe className="size-3" />,
+        },
+        {
+          type: "Source",
+          href: "https://github.com/yrdly-ng/yrdly-app",
+          icon: <Icons.github className="size-3" />,
+        },
+      ],
+      image: "/project images/yrdly-webapp.webp",
+      video: "",
+    },
+    {
+      title: "YRDLY Mobile App",
+      href: "https://play.google.com/store/apps/details?id=com.yrdly",
+      dates: "Current",
+      active: true,
+      description:
+        "The YRDLY app for phones, live on Google Play. It uses the same accounts and data as the web app, and adds push notifications and offline access to the marketplace, events, bookings and messages.",
+      technologies: [
+        "React Native",
+        "Expo",
+        "TypeScript",
+        "Supabase",
+        "EAS",
+        "Codemagic",
+      ],
+      links: [
+        {
+          type: "Google Play",
+          href: "https://play.google.com/store/apps/details?id=com.yrdly",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/project images/yrdly-mobile.webp",
+      video: "",
+    },
+    {
+      title: "YRDLY Website",
       href: "https://yrdly.ng/",
       dates: "Current",
       active: true,
       description:
-        "Neighborhoods in Nigeria have no dedicated digital layer for local life, so residents rely on scattered WhatsApp groups and word of mouth to find trusted services, stay informed, or connect nearby. Yrdly is a multi-platform community ecosystem I designed and built from the ground up, made of a public website, a web app, and a native mobile app that share one Supabase backend. The public site covers discovery, marketplace and event previews, a blog, campaign results, newsletter signups, and trust and safety information, and sends visitors into the app. Across the platform it serves over 5,000 active neighborhood users and improved interaction response times by 60%.",
+        "The public website for YRDLY. It introduces the product, previews marketplace listings and events, collects newsletter sign-ups, and brings visitors into the app.",
       technologies: [
         "Next.js",
         "TypeScript",
@@ -210,108 +334,15 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Yrdly Web App",
-      href: "https://app.yrdly.ng/",
-      dates: "Current",
-      active: true,
-      description:
-        "The authenticated Yrdly product: a neighborhood social feed, community discovery, a local marketplace with escrow checkout, events and ticketing, business catalogs and service bookings, messaging, notifications, safety and moderation tools, and admin flows. Payments run through Payluk escrow, where funds are held until delivery is confirmed, and disputes are raised directly against the transaction. Covered by Playwright end-to-end QA and monitored with Sentry and PostHog.",
-      technologies: [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Supabase",
-        "Tailwind CSS",
-        "Playwright",
-        "Sentry",
-      ],
-      links: [
-        {
-          type: "Web App",
-          href: "https://app.yrdly.ng/",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/yrdly-ng/yrdly-app",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/project images/yrdly-webapp.webp",
-      video: "",
-    },
-    {
-      title: "Yrdly Mobile App",
-      href: "https://play.google.com/store/apps/details?id=com.yrdly",
-      dates: "Current",
-      active: true,
-      description:
-        "The native iOS and Android client for Yrdly, built with Expo and React Native on the same backend as the web app. It brings the local feed, marketplace listings and checkout, events and tickets, business catalogs and bookings, communities, messaging, push notifications, offline caching, and account safety tools to a phone. Shown here is the store-listing artwork for the App Store and Google Play submissions.",
-      technologies: [
-        "React Native",
-        "Expo",
-        "TypeScript",
-        "Supabase",
-        "EAS",
-        "Codemagic",
-      ],
-      links: [
-        {
-          type: "Google Play",
-          href: "https://play.google.com/store/apps/details?id=com.yrdly",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Source",
-          href: "https://github.com/yrdly-ng/yrdly-mobile",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/project images/yrdly-mobile.webp",
-      video: "",
-    },
-    {
-      title: "OwnGen",
-      href: "https://owngen-marketing.vercel.app",
-      dates: "Nov 2026 - Present",
-      active: true,
-      description:
-        "OwnGen is a local AI image studio for Windows that turns a prompt into an image on the user's own NVIDIA GPU, so prompts and artwork never leave the machine. I built the prelaunch marketing site (features, how it works, system requirements, pricing, FAQ, and policy pages) and a Windows desktop prototype that runs Stable Diffusion locally through an Electron and React interface with a Python generation engine. The product is pre-launch, with hardware testing and checkout still to finish.",
-      technologies: [
-        "Next.js",
-        "React",
-        "TypeScript",
-        "Tailwind CSS",
-        "Electron",
-        "Python",
-        "Vercel",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://owngen-marketing.vercel.app",
-          icon: <Icons.globe className="size-3" />,
-        },
-        {
-          type: "Desktop",
-          href: "https://github.com/Oluwaferanmi-Dev/owngen-desktop",
-          icon: <Icons.github className="size-3" />,
-        },
-      ],
-      image: "/project images/owngen.webp",
-      video: "",
-    },
-    {
       title: "Street Priests",
       href: "https://streetpriests.org",
       dates: "Aug 2025 - Nov 2025",
       active: true,
       description:
-        "Street Priests is a youth-led Nigerian nonprofit based in Calabar that rescues, shelters, and educates homeless street children, and needed a public-facing site that could build trust with donors and volunteers while clearly communicating its mission. I designed and built the full site in React, TypeScript, and Tailwind, with a Supabase-backed data layer. Optimized for sub-second load times, the platform streamlined donation and volunteer onboarding, driving a 45% increase in online volunteer sign-ups.",
+        "The website for a nonprofit in Calabar that rescues, shelters and educates children living on the street. I designed and built the full site, with clear ways for visitors to donate and volunteer.",
       technologies: [
         "React",
         "TypeScript",
-        "Node.js",
         "Tailwind CSS",
         "Supabase",
         "Vercel",
@@ -327,37 +358,12 @@ export const DATA = {
       video: "",
     },
     {
-      title: "Farrah Tutors",
-      href: "https://www.farrahtutors.com/",
-      dates: "Feb 2026 - May 2026",
-      active: true,
-      description:
-        "Farrah Tutors needed a platform that could support both virtual and in-person tutoring bookings for students across multiple education levels, without the manual back-and-forth of scheduling by phone or message. I built the platform in React, TypeScript, and Node.js with a Supabase backend, covering tutor and session listings, automated scheduling, and academic support requests, reducing manual booking turnaround by 80% and successfully handling over 1,200 student bookings.",
-      technologies: [
-        "React",
-        "TypeScript",
-        "Node.js",
-        "Tailwind CSS",
-        "Supabase",
-        "Vercel",
-      ],
-      links: [
-        {
-          type: "Website",
-          href: "https://www.farrahtutors.com/",
-          icon: <Icons.globe className="size-3" />,
-        },
-      ],
-      image: "/project images/farrahtutors.png",
-      video: "",
-    },
-    {
-      title: "LeanSite AI",
+      title: "LeanSite",
       href: "https://getleansite.com/",
       dates: "Jan 2025 - May 2025",
       active: true,
       description:
-        "Property managers coordinating cleaning agencies typically handle this through phone calls and spreadsheets, with no shared system for booking, scheduling, or tracking jobs. LeanSite AI is a platform I built to connect property managers directly with professional cleaning agencies, handling booking requests, scheduling, and job management in one place. I built the frontend in React and TypeScript with Tailwind, integrating with backend APIs to keep booking and scheduling data in sync in real time across 50+ managing partners.",
+        "A platform for property managers and cleaning agencies, built at FUNKASH Technology. I led the frontend: four dashboards, for admins, property managers, cleaners and agencies, connected to the booking, scheduling and job status APIs.",
       technologies: [
         "React",
         "TypeScript",
@@ -373,6 +379,31 @@ export const DATA = {
         },
       ],
       image: "/project images/limpiar.png",
+      video: "",
+    },
+    {
+      title: "OwnGen",
+      href: "https://owngen-marketing.vercel.app",
+      dates: "Nov 2026 - Present",
+      active: true,
+      description:
+        "An AI image studio for Windows that runs on the user's own graphics card, so prompts and pictures stay on their computer. I built the website and a working desktop prototype. It has not launched yet.",
+      technologies: [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Electron",
+        "Python",
+        "Vercel",
+      ],
+      links: [
+        {
+          type: "Website",
+          href: "https://owngen-marketing.vercel.app",
+          icon: <Icons.globe className="size-3" />,
+        },
+      ],
+      image: "/project images/owngen.webp",
       video: "",
     },
   ],

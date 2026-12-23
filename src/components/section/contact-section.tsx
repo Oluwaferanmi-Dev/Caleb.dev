@@ -33,19 +33,19 @@ export default function ContactSection() {
       </div>
       <div className="relative flex flex-col items-center gap-5 text-center z-10">
         <h2 className="text-3xl font-bold tracking-tighter sm:text-5xl">
-          Get in Touch
+          Tell me what you need
         </h2>
         <p className="mx-auto max-w-lg text-muted-foreground text-balance">
-          Have a project in mind or want to discuss opportunities? Send an email or shoot me a DM on{" "}
+          Send me the problem you want solved, any deadline and a rough budget. You can also message me on{" "}
           <Link
             href={DATA.contact.social.X.url}
             target="_blank"
             rel="noopener noreferrer"
             className="text-blue-500 hover:underline underline-offset-4 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-2 rounded-sm"
           >
-            Twitter / X
+            X
           </Link>
-          . I&apos;ll get back to you as soon as possible.
+          .
         </p>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-3 w-full max-w-md pt-2">

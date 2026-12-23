@@ -9,7 +9,7 @@ import ContactSection from "@/components/section/contact-section";
 
 import ProjectsSection from "@/components/section/projects-section";
 import WorkSection from "@/components/section/work-section";
-import { ArrowUpRight, FileText } from "lucide-react";
+import { ArrowUpRight, FileText, Mail } from "lucide-react";
 
 const BLUR_FADE_DELAY = 0.04;
 
@@ -31,7 +31,14 @@ export default function Page() {
                 delay={BLUR_FADE_DELAY}
                 text={DATA.description}
               />
-              <BlurFade delay={BLUR_FADE_DELAY * 2} className="pt-1">
+              <BlurFade delay={BLUR_FADE_DELAY * 2} className="pt-1 flex flex-wrap gap-2">
+                <a
+                  href={DATA.contact.social.email.url}
+                  className="inline-flex items-center gap-1.5 text-xs sm:text-sm font-medium bg-primary text-primary-foreground hover:bg-primary/90 transition-colors px-3 py-1.5 rounded-lg w-fit shadow-xs"
+                >
+                  <Mail className="size-4" />
+                  <span>Email me about a project</span>
+                </a>
                 <Link
                   href={DATA.contact.social.Resume.url}
                   target="_blank"
@@ -51,6 +58,31 @@ export default function Page() {
               </Avatar>
             </BlurFade>
           </div>
+        </div>
+      </section>
+      <section id="services">
+        <div className="flex min-h-0 flex-col gap-y-6">
+          <BlurFade delay={BLUR_FADE_DELAY * 2.5}>
+            <h2 className="text-xl font-bold">What I can build for you</h2>
+          </BlurFade>
+          <BlurFade delay={BLUR_FADE_DELAY * 3}>
+            <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+              {DATA.services.map((service) => (
+                <li
+                  key={service.title}
+                  className="flex flex-col gap-1.5 rounded-xl border border-border bg-background p-5"
+                >
+                  <h3 className="font-semibold">{service.title}</h3>
+                  <p className="text-sm text-pretty leading-relaxed text-muted-foreground">
+                    {service.description}
+                  </p>
+                </li>
+              ))}
+            </ul>
+            <p className="mt-4 text-sm text-muted-foreground">
+              You get a written scope and a fixed price before any work starts.
+            </p>
+          </BlurFade>
         </div>
       </section>
       <section id="about">
